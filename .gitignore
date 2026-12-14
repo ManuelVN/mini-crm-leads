@@ -1,0 +1,5 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+26.3.1
